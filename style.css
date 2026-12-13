@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #ffffff;
+  color: #1f2937;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+.site-header {
+  background-color: #0f2a4d;
+  color: #ffffff;
+  padding: 1.25rem 1.5rem 3rem;
+  text-align: center;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.nav a {
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav a:hover,
+.nav a:focus {
+  text-decoration: underline;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2.25rem;
+  line-height: 1.2;
+}
+
+.subtitle {
+  margin: 0;
+  color: #dbe7f5;
+}
+
+main {
+  width: min(880px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+}
+
+.section {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid #d9e2ef;
+}
+
+.section:last-child {
+  border-bottom: none;
+}
+
+h2 {
+  margin: 0 0 1rem;
+  color: #0f2a4d;
+  font-size: 1.6rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+.project-card {
+  padding: 1.5rem;
+  border: 1px solid #d9e2ef;
+  border-left: 5px solid #0f2a4d;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(15, 42, 77, 0.08);
+}
+
+.project-card h3 {
+  margin: 0 0 0.75rem;
+  color: #0f2a4d;
+  font-size: 1.25rem;
+  line-height: 1.35;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.65rem 1rem;
+  border-radius: 6px;
+  background-color: #0f2a4d;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.button:hover,
+.button:focus {
+  background-color: #1b4174;
+}
+
+.text-link,
+#contact a {
+  color: #0f2a4d;
+  font-weight: bold;
+}
+
+.site-footer {
+  padding: 1.5rem;
+  background-color: #eef3f9;
+  color: #0f2a4d;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    padding: 1rem 1rem 2.25rem;
+  }
+
+  .nav {
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  main {
+    width: calc(100% - 1.5rem);
+    padding-top: 1rem;
+  }
+
+  .project-card {
+    padding: 1.25rem;
+  }
+
+  .project-links {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .button {
+    text-align: center;
+  }
+}
